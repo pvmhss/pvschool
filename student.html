@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PVMHSS-Student Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/PV LOGO PNG.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <img src="images/PV LOGO PNG.png">
+    <h2>PV School - Student Portal</h2>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="achievement.html">Achievements</a>
+    <a href="admission.html">Admission</a>
+    <a href="staff.html">Staff</a>
+    <a href="student.html">Student Portal</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="section">
+    <h2>Student Login</h2>
+
+    <form onsubmit="login(); return false;">
+        <input type="text" id="user" placeholder="Student ID" required>
+        <input type="password" id="pass" placeholder="Password" required>
+        <button type="submit">Login</button>
+    </form>
+
+    <p id="msg"></p>
+</div>
+
+<script>
+function login() {
+    let u = document.getElementById("user").value;
+    let p = document.getElementById("pass").value;
+
+    if (u === "student" && p === "1234") {
+        document.getElementById("msg").innerHTML = 
+        "🎉 Welcome, Student!<br>Result: PASS<br>Attendance: 92%";
+    } 
+    else if (u === "Sankar" && p === "2009") {
+        document.getElementById("msg").innerHTML =
+        "🎉 Welcome, Sankar!<br>Result: PASS<br>Attendance: 100%";
+    }
+    else if (u === "Karthik" && p === "2010") {
+        document.getElementById("msg").innerHTML =
+        "🎉 Welcome, Karthik!<br>Result: PASS<br>Attendance: 100%";        
+    }  
+    else if (u === "Prasad" && p === "1609") {
+        document.getElementById("msg").innerHTML =
+        "🎉 Welcome, Prasad!<br>Result: Fail<br>Attendance: 50%";        
+    }
+    else if (u === "Gokul" && p === "9999") {
+        document.getElementById("msg").innerHTML =
+        "🎉 Welcome, Gokul!<br>Result: Fail<br>Attendance: 50%";        
+    }
+    else {
+        document.getElementById("msg").innerHTML = "❌ Invalid Login";
+    }
+}
+</script>
+
+<footer>© 2026 PV Matriculation Higher Secondary School</footer>
+
+</body>
+</html>

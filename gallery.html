@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PVMHSS-Gallery</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/PV LOGO PNG.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <img src="images/PV LOGO PNG.png">
+    <h2>PV Matriculation Higher Secondary School<br>
+        Sivadhapuram,Salem-636307.</h2>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="achievement.html">Achievements</a>
+    <a href="admission.html">Admission</a>
+    <a href="staff.html">Staff</a>
+    <a href="student.html">Student Portal</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="section">
+    <h2>School Gallery</h2>
+
+    <h2>School laboratories</h2>
+
+    <div class="gallery">
+        <div>
+            <img src="images/labs/computer_science_lab.png" onclick="openLightbox(this.src)">
+            <p><b>COMPUTER LAB</b></p>
+        </div>
+        <div>
+            <img src="images/labs/biology_lab.png" onclick="openLightbox(this.src)">
+            <p><b>BIOLOGY LAB</b></p>
+        </div>
+        <div>
+            <img src="images/labs/physics_lab.png" onclick="openLightbox(this.src)">
+            <p><b>PHYSICS LAB</b></p>
+        </div>
+        <div>
+            <img src="images/labs/chemistry_lab.png" onclick="openLightbox(this.src)">
+            <p><b>CHEMISTRY LAB</b></p>
+        </div>
+        
+    </div>
+
+    <h2>Extra Curricular Activities</h2>
+    
+    <h2>Yoga</h2>
+
+    <div class="gallery">
+        <div>
+            <img src="images/extra_cur_act/yoga1.jpg" onclick="openLightbox(this.src)">
+        </div>
+        <div>
+            <img src="images/extra_cur_act/yoga2.jpg" onclick="openLightbox(this.src)">
+        </div>
+        <div>
+            <img src="images/extra_cur_act/yoga3.jpg" onclick="openLightbox(this.src)">
+        </div>
+    </div>
+    
+    <h2>Silambam</h2>
+
+    <div class="gallery">
+        <div>
+            <img src="images/extra_cur_act/silambam1.jpg" onclick="openLightbox(this.src)">
+        </div>
+        <div>
+            <img src="images/extra_cur_act/silambam2.jpg" onclick="openLightbox(this.src)">
+        </div>
+        <div>
+            <img src="images/extra_cur_act/silambam3.jpg" onclick="openLightbox(this.src)">
+        </div>
+    </div>
+    
+    <h2>Taekwondo</h2>
+
+    <div class="gallery">
+        <div>
+            <img src="images/extra_cur_act/taekwondo1.jpg" onclick="openLightbox(this.src)">
+        </div>
+        <div>
+            <img src="images/extra_cur_act/taekwondo2.jpg" onclick="openLightbox(this.src)">
+        </div>
+        <div>
+            <img src="images/extra_cur_act/taekwondo3.jpg" onclick="openLightbox(this.src)">
+        </div>
+    </div>
+    
+    <h2>Chess</h2>
+
+    <div class="gallery">
+        <div>
+            <img src="images/extra_cur_act/chess1.jpg" onclick="openLightbox(this.src)">
+        </div>
+        <div>
+            <img src="images/extra_cur_act/chess2.jpg" onclick="openLightbox(this.src)">
+        </div>
+        <div>
+            <img src="images/extra_cur_act/chess3.jpg" onclick="openLightbox(this.src)">
+        </div>
+    </div>
+
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img">
+</div>
+
+<script>
+function openLightbox(src) {
+    document.getElementById("lightbox").style.display = "flex";
+    document.getElementById("lightbox-img").src = src;
+}
+
+function closeLightbox() {
+    document.getElementById("lightbox").style.display = "none";
+}
+</script>
+
+
+<footer>© 2026 PV Matriculation Higher Secondary School</footer>
+
+</body>
+</html>
